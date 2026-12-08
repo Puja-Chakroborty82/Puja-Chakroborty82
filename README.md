@@ -44,15 +44,14 @@
 
 ---
 
+
 ## 🔥 Top Languages
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Puja-Chakroborty82&layout=compact&theme=tokyonight)
 
----
-
 ## 🤝 Connect With Me
 
-- 💼 LinkedIn: Add your LinkedIn profile link
+- 💼 LinkedIn: linkedin.com/in/prianti-chakroborty-puja-58732a454
 - 🌐 Portfolio: Add your portfolio website link
 
 <p align="center">
